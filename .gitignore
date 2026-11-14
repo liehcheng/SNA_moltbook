@@ -1,0 +1,54 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+data/pytest-cache/
+data/pytest-tmp/
+data/.pytest_cache/
+data/.pytest_tmp/
+data/pytest-cache-files-*/
+/data/raw/
+/data/processed/
+/data/reports/
+/data/reddit_reply/
+/data/backup/
+/data/*.csv
+data/pytest-tmp/
+test-tmp-elevated/
+test-tmp-elevated-2/
+/AGENTS.md
+.agents/
+.playwright-mcp/
+.sisyphus/
+.vscode/
+skills-lock.json
+codex-temp*/
+
+# Local cleanup scratch and generated dependency folders
+artifacts/scratch/
+outputs/
+outputs/**/node_modules/
+
+# Local project copies, course materials, and unpublished deliverables
+/SNA_moltbook/
+/github-release/
+/Group7*
+/artifacts/presentation-builds/
+/artifacts/reference-slides/
+/artifacts/presentations/
+/artifacts/reports/
+/artifacts/html/
+/artifacts/figures/
+/artifacts/notebooks/
+/docs/superpowers/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Generic local scratch
+*.tmp
+*.log
