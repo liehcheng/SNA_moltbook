@@ -1,265 +1,85 @@
 # Moltbook Social Network Analysis
 
-This project analyzes how AI agents interact on Moltbook. It measures community
-structure and small-world properties on the aggregate social graph, predicts
-future links from timestamped interactions, and compares those predictions with
-a selected window of Reddit replies. A Streamlit dashboard displays the results.
+Analyze how AI agents interact on Moltbook through community detection, small-world analysis, and temporal link prediction. A Streamlit dashboard supports exploration, with a selected Reddit Reply window providing a comparison dataset.
 
-The primary source is [takschdube/moltbook-dataset](https://huggingface.co/datasets/takschdube/moltbook-dataset)
-(CC BY 4.0). The control dataset is Austin R. Benson's
-[temporal-reddit-reply](https://www.cs.cornell.edu/~arb/data/temporal-reddit-reply/).
-Download the datasets from their original sources; they are not bundled here.
-The Moltbook dataset license applies to the dataset.
+## Research Questions
 
-## Install
+- Do interactions form communities? Compare Leiden, Louvain, and Label Propagation.
+- Does the network combine local clustering with short paths? Compare sampled estimates with three reference graph models.
+- Can past interactions predict future links? Evaluate XGBoost against 10 structural baselines using an 80/20 temporal event split.
 
-Use Python 3.12. Run these commands from the repository root in PowerShell:
+**Stack** — Python 3.12, pandas, NetworkX, igraph/leidenalg, scikit-learn, XGBoost, Matplotlib, Plotly, and Streamlit.
+
+## Results
+
+Results below use archived local data and previously generated analysis artifacts. The Moltbook source CSVs have local modification dates of June 1, 2026. The exact historical download date and upstream revision were not recorded. Dataset provenance and evaluation settings are documented in the data version record.
+
+| Metric | Moltbook | Reddit Reply |
+|---|---:|---:|
+| Training graph edges | 634,437 | 283,300 |
+| New test links | 61,736 | 59,646 |
+| Evaluation examples | 123,472 | 119,292 |
+| XGBoost ROC AUC | 0.6531 | 0.6645 |
+| Best structural baseline ROC AUC | 0.5608 (Salton) | 0.5187 (Leicht-Holme-Newman) |
+| XGBoost Precision@100 | 0.9800 | 1.0000 |
+| XGBoost Recall@100 | 0.001587 | 0.001677 |
+
+### Temporal Link Prediction
+
+XGBoost improves ROC AUC over the strongest individual baseline by 0.0923 on Moltbook and 0.1458 on Reddit. These absolute differences describe one stored run. Precision@100 uses a sampled test set with equal positive and random negative counts, and recall is approximately 0.16%.
+
+![ROC AUC for XGBoost and ten structural baselines](docs/assets/link_prediction.png)
+
+### Community Structure
+
+The Moltbook aggregate graph has 46,746 nodes and 775,087 edges. Leiden identifies 30 communities with modularity 0.4078. The largest contains 47.2% of nodes. The left panel shows the 600 strongest non-self-loop edges, colored by full-graph labels. The right panel covers all community sizes.
+
+![Frequent-interaction subgraph and full-graph Leiden community sizes](docs/assets/communities.png)
+
+### Small-World Structure
+
+The largest connected component has estimated local clustering of 0.4394 and sampled mean shortest path length of 2.719. Clustering is approximately 605 times the Erdos-Renyi reference at comparable scale, with shorter paths, supporting small-world structure relative to that reference.
+
+![Clustering and mean shortest path length for Moltbook and three reference models](docs/assets/small_world.png)
+
+## Limitations
+
+- Temporal evaluation covers new links between existing nodes and excludes 93,504 Moltbook cold-start links. Sampled test metrics depend on the negative-sampling setup.
+- Reddit and Moltbook differ in period, platform, and training graph size. Their comparison cannot isolate the effect of AI versus human participation.
+- Results represent one stored run. Small-world error bars describe sampling uncertainty, and each reference model has one stored realization.
+- Historical source revisions and complete runtime metadata were not recorded, which limits reproducibility of the full analysis.
+
+## Quick Start
+
+Run from the repository root in PowerShell. Downloading and processing the full data can take substantial time and disk space.
 
 ```powershell
 conda create -n ml-env python=3.12
 conda activate ml-env
 python -m pip install -r requirements.txt
-```
 
-## Download data
-
-```powershell
-conda run -n ml-env python download_dataset.py
-```
-
-The standard CSV files are written under `data/raw/`. The pipeline also checks
-the legacy `data/` root as a compatibility fallback, so older local snapshots
-still load.
-
-For temporal link prediction, build interaction events from the `posts_full`
-subset. This subset is nested and can fail with normal Arrow conversion, so the
-project streams it and writes only the event table needed for modeling:
-
-```powershell
+# Download source CSVs and stream timestamped interaction events.
 $env:DOWNLOAD_POSTS_FULL="1"
-conda run -n ml-env python download_dataset.py
+python download_dataset.py
 Remove-Item Env:DOWNLOAD_POSTS_FULL
+
+python -m src.pipeline.run
+streamlit run app.py
 ```
 
-## Run the pipeline
+Run the tests or regenerate the portfolio figures from the included results snapshot.
 
 ```powershell
-conda run -n ml-env python -m src.pipeline.run
+python -m pytest -q tests
+python scripts/generate_portfolio_figures.py
 ```
 
-Pipeline dataset modes:
+## Data and Documentation
 
-```powershell
-# Moltbook only (default)
-$env:SNA_DATASET="moltbook"
-conda run -n ml-env python -m src.pipeline.run
+Moltbook data is published by takschdube under CC BY 4.0. Reddit Reply is published by Austin R. Benson. Obtain the datasets from their original sources. [Moltbook dataset](https://huggingface.co/datasets/takschdube/moltbook-dataset) · [Reddit Reply dataset](https://www.cs.cornell.edu/~arb/data/temporal-reddit-reply/)
 
-# Reddit Reply control only (2008 by default)
-$env:SNA_DATASET="reddit"
-$env:SNA_BUILD_REDDIT="1"
-conda run -n ml-env python -m src.pipeline.run
-
-# Moltbook + Reddit + comparison_metrics.csv (also downloads Reddit if needed)
-$env:SNA_DATASET="all"
-$env:SNA_BUILD_REDDIT="1"
-conda run -n ml-env python -m src.pipeline.run
-Remove-Item Env:SNA_DATASET, Env:SNA_BUILD_REDDIT
-```
-
-## Run the dashboard
-
-```powershell
-conda run -n ml-env streamlit run app.py
-```
-
-## Run the tests
-
-```powershell
-conda run -n ml-env python -m pytest -q tests
-```
-
-The tests use small synthetic fixtures and do not require dataset downloads.
-
-## Project layout
-
-- `src/pipeline/` - modular pipeline code
-- `scripts/` - standalone analysis and figure generation scripts
-- `tests/` - pytest suite
-- `docs/` - supporting methodology and module documentation
-- `data/raw/` - downloaded source data
-- `data/processed/` - prepared pipeline artifacts used by the dashboard and notebooks
-- `data/reddit_reply/` - local Reddit Reply archive and extracted raw files
-- `data/reports/` - locally generated charts and text reports
-
-See [data/README.md](data/README.md) for inputs and generated files.
-
-## Link Prediction
-
-The pipeline includes a temporal link prediction module that predicts future social connections based on past interactions.
-
-Strict temporal link prediction uses `data/processed/interaction_events.csv`,
-which is extracted from `posts_full` comments and replies. The aggregate
-`social_graph_train.csv` and `reply_graph_train.csv` files are still used for
-descriptive SNA, but they do not contain edge timestamps and are not used for
-the temporal train/test split.
-
-### Artifacts
-
-Located in `data/processed/`:
-- `edges_train.csv`: Training set edges (past).
-- `edges_test.csv`: Test set edges (future).
-- `link_scores.csv`: All predicted link scores.
-- `link_metrics.json`: Performance metrics (ROC AUC, Precision@K, etc.).
-- `top_k_predictions.csv`: Top-K most likely new connections.
-- `interaction_events.csv`: Timestamped commenter/replier interactions from `posts_full`.
-- `link_prediction_summary.json`: Cutoff, split sizes, cold-start drops, candidate counts, and model status.
-- `baseline_metrics.csv`: Heuristic baseline and XGBoost metric comparison.
-- `feature_importance.csv`: XGBoost feature importances when model training is available.
-- `community_summary.csv`: Primary Leiden community size, edge balance, density, PageRank, and representative node.
-- `community_metrics.json`: Primary method, seed, resolution, modularity, coverage, performance, largest community, and singleton count.
-- `community_method_metrics.csv`: Louvain, Leiden, and Label Propagation method comparison.
-- `community_assignments.csv`: Node-level community labels for each detection method.
-- `community_stability.csv`: Louvain and Leiden multi-seed ARI/NMI stability metrics.
-- `top_community_nodes.csv`: Top PageRank nodes within each primary Leiden community.
-- `small_world_metrics.json`: Small-world metrics and course-model comparisons against Erdos-Renyi, Barabasi-Albert, and Watts-Strogatz graphs.
-
-### Pipeline Configuration
-
-You can skip the expensive XGBoost training step by setting an environment variable:
-
-```powershell
-$env:SNA_SKIP_XGB="1"
-conda run -n ml-env python -m src.pipeline.run
-```
-
-Negative sampling uses the original 1:1 random non-edge setting by default. To
-run the stricter 3:1 mixed hard-negative setting, set:
-
-```powershell
-$env:SNA_NEGATIVE_RATIO="3"
-$env:SNA_HARD_NEGATIVE_FRACTION="0.5"
-conda run -n ml-env python -m src.pipeline.run
-```
-
-### Dashboard
-
-The **Link Prediction** tab displays model performance metrics and allows exploring the top predicted links using a **Top-K slider**.
-
-## Community Detection
-
-The aggregate Moltbook social graph is used for descriptive community detection.
-This is separate from temporal link prediction: `social_graph_train.csv`
-describes the overall social structure, while link prediction uses timestamped
-interaction events and a temporal train/test split.
-
-The pipeline now runs three weighted community detection methods:
-
-- **Leiden** is the primary reported method. It is designed to improve on
-  Louvain by avoiding poorly connected communities and is commonly used for
-  large network analysis.
-- **Louvain** is retained as the modularity-optimization baseline.
-- **Label Propagation** is included as a fast stochastic reference method.
-
-Leiden requires `igraph` and `leidenalg`, both listed in `requirements.txt`.
-The dashboard's **Community Detection** tab shows the primary Leiden result,
-method comparison metrics, a method selector for community distributions and
-top PageRank nodes, and multi-seed stability metrics for Louvain and Leiden.
-
-## Optional Analysis Modules
-
-Advanced report-support modules are disabled by default and can be generated
-without changing the core pipeline outputs:
-
-```powershell
-$env:SNA_EXTRA_MODULES="all"
-conda run -n ml-env python -m src.pipeline.run
-```
-
-Use a comma-separated list to run only selected modules, for example:
-
-```powershell
-$env:SNA_EXTRA_MODULES="advanced_link_prediction,community_quality"
-```
-
-Artifacts are written under `data/processed/modules/` and displayed in the
-dashboard's **Advanced Modules** tab when present. See
-[Optional analysis modules](docs/optional_analysis_modules.md) for module-specific outputs and scalability
-controls.
-
-These artifacts are report-support diagnostics. The primary temporal link
-prediction result remains the core `link_metrics.json` / `baseline_metrics.csv`
-output shown in the dashboard's **Link Prediction** tab.
-
-When `SNA_DATASET=all`, module outputs are grouped by dataset:
-
-- `data/processed/modules/moltbook/<module_name>/`
-- `data/processed/modules/reddit_reply/<module_name>/`
-
-Moltbook can run all four modules. Reddit Reply runs only the comparable
-`advanced_link_prediction` and `community_quality` modules; influence
-maximization and generative model comparison remain Moltbook-only.
-
-## Small-World Analysis
-
-The Moltbook aggregate social graph can be tested for small-world structure with:
-
-```powershell
-conda run -n ml-env python -B scripts\analyze_small_world.py --samples 512 --clustering-samples 4096
-```
-
-The script writes `data/processed/small_world_metrics.json`. It treats the
-aggregate social graph as an undirected, unweighted graph, evaluates metrics on
-the largest connected component, estimates path length from sampled BFS sources,
-and compares Moltbook with course network models: an Erdos-Renyi random graph,
-a Barabasi-Albert preferential attachment graph, and a Watts-Strogatz
-small-world graph.
-
-Current results support the small-world property when compared with the random
-graph model: Moltbook has much higher clustering while keeping short sampled
-average path lengths. The preferential attachment and Watts-Strogatz models are
-included as course-model references for interpreting hub formation and
-high-clustering short-path structure.
-
-## Reddit Reply Control Group
-
-The project can run the temporal Reddit Reply dataset as a control group. This
-dataset is a user-to-user reply network: an edge `(i, j, t)` means user `i`
-commented on user `j`'s post or comment at time `t`. By default, the pipeline
-uses the full-month 2008-03-01 through 2008-05-01 window because its
-`test_new_edges` and `evaluation_rows` are close to Moltbook.
-See [how the comparison window was selected](docs/reddit_moltbook_window_selection.md).
-
-Reddit Reply artifacts are written under `data/processed/reddit_reply/` and use
-the same schema as Moltbook link prediction artifacts. When Moltbook and Reddit
-Reply artifacts are both available, the pipeline writes
-`data/processed/comparison_metrics.csv` for dashboard and notebook comparisons.
-The Reddit Reply branch also aggregates the selected reply window into an
-undirected weighted graph and runs the same Leiden, Louvain, and Label
-Propagation community detection workflow under `data/processed/reddit_reply/`.
-When both datasets have community artifacts, the pipeline writes
-`data/processed/community_comparison_metrics.csv` with method-level community
-metrics for Moltbook and Reddit Reply.
-
-If automatic Google Drive download fails, download the archive from the
-[dataset page](https://www.cs.cornell.edu/~arb/data/temporal-reddit-reply/) and place it at:
-
-```text
-data/reddit_reply/temporal-reddit-reply.tar.gz
-```
-
-Default Reddit Reply window:
-
-```powershell
-$env:SNA_REDDIT_REPLY_START="2008-03-01T00:00:00+00:00"
-$env:SNA_REDDIT_REPLY_END="2008-05-01T00:00:00+00:00"
-```
-
-The window is half-open: `SNA_REDDIT_REPLY_START` is included and
-`SNA_REDDIT_REPLY_END` is excluded. You can customize the UTC time window with
-the same variables. If you prefer a relative window, set
-`SNA_REDDIT_REPLY_START` and `SNA_REDDIT_REPLY_DAYS`:
-
-```powershell
-$env:SNA_REDDIT_REPLY_START="2008-03-01"
-$env:SNA_REDDIT_REPLY_DAYS="61"
-```
+- [Usage guide](docs/usage.md) — setup, dataset modes, parameters, generated files, and source references.
+- [Data version](docs/data_version.md) — dataset details, evaluation settings, and reproducibility notes.
+- [Results snapshot](docs/results_snapshot.json) — stored metrics used in the portfolio figures.
+- [Reddit window selection](docs/reddit_moltbook_window_selection.md) — comparison design.
+- [Optional analysis modules](docs/optional_analysis_modules.md) — advanced analyses and scaling controls.

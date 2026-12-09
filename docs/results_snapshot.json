@@ -1,0 +1,5559 @@
+{
+  "moltbook": {
+    "summary": {
+      "status": "ready",
+      "train_fraction": 0.8,
+      "cutoff_timestamp": "2026-02-07T13:48:59.564093+00:00",
+      "train_events": 2504390,
+      "test_events": 626098,
+      "train_edges": 634437,
+      "test_new_edges": 61736,
+      "raw_test_new_edges": 155240,
+      "dropped_cold_start_edges": 93504,
+      "model_status": "ready",
+      "candidate_count": 1774601,
+      "evaluation_rows": 123472,
+      "evaluation_positive_rate": 0.5,
+      "candidate_positive_rate": 0.0048698271,
+      "negative_ratio": 1.0,
+      "hard_negative_fraction": 0.0,
+      "train_negative_edges": 634437,
+      "test_negative_edges": 61736
+    },
+    "metrics": {
+      "roc_auc": 0.6531258512,
+      "precision_at_k": 0.98,
+      "recall_at_k": 0.0015874044,
+      "map": 0.6599301542
+    },
+    "baselines": [
+      {
+        "model": "Common Neighbors",
+        "roc_auc": 0.5182663682986,
+        "precision_at_k": 0.13,
+        "recall_at_k": 0.0002105740572761,
+        "map": 0.4994746992168374
+      },
+      {
+        "model": "Jaccard",
+        "roc_auc": 0.5559407069823781,
+        "precision_at_k": 0.26,
+        "recall_at_k": 0.0004211481145522,
+        "map": 0.5252835295497429
+      },
+      {
+        "model": "Adamic-Adar",
+        "roc_auc": 0.5207813214002031,
+        "precision_at_k": 0.13,
+        "recall_at_k": 0.0002105740572761,
+        "map": 0.4990496010860759
+      },
+      {
+        "model": "Resource Allocation",
+        "roc_auc": 0.525054472034348,
+        "precision_at_k": 0.1,
+        "recall_at_k": 0.0001619800440585,
+        "map": 0.4962079036988028
+      },
+      {
+        "model": "Preferential Attachment",
+        "roc_auc": 0.4709939980810328,
+        "precision_at_k": 0.06,
+        "recall_at_k": 9.71880264351432e-05,
+        "map": 0.4569400523504002
+      },
+      {
+        "model": "Salton Index",
+        "roc_auc": 0.5608408174134328,
+        "precision_at_k": 0.25,
+        "recall_at_k": 0.0004049501101464,
+        "map": 0.5236185567471949
+      },
+      {
+        "model": "Sorensen Index",
+        "roc_auc": 0.5559407069823781,
+        "precision_at_k": 0.26,
+        "recall_at_k": 0.0004211481145522,
+        "map": 0.5252835295497429
+      },
+      {
+        "model": "Hub Promoted Index",
+        "roc_auc": 0.509131878044824,
+        "precision_at_k": 0.56,
+        "recall_at_k": 0.000907088246728,
+        "map": 0.4988931210149608
+      },
+      {
+        "model": "Hub Depressed Index",
+        "roc_auc": 0.5546214142095418,
+        "precision_at_k": 0.27,
+        "recall_at_k": 0.0004373461189581,
+        "map": 0.527007993182936
+      },
+      {
+        "model": "Leicht-Holme-Newman",
+        "roc_auc": 0.556444718610123,
+        "precision_at_k": 0.37,
+        "recall_at_k": 0.0005993261630167,
+        "map": 0.5142586197396318
+      },
+      {
+        "model": "XGBoost",
+        "roc_auc": 0.6531258512243374,
+        "precision_at_k": 0.98,
+        "recall_at_k": 0.001587404431774,
+        "map": 0.6599301541964911
+      }
+    ]
+  },
+  "reddit_reply": {
+    "summary": {
+      "status": "ready",
+      "train_fraction": 0.8,
+      "cutoff_timestamp": "2008-04-19T02:17:04+00:00",
+      "train_events": 383396,
+      "test_events": 95849,
+      "train_edges": 283300,
+      "test_new_edges": 59646,
+      "raw_test_new_edges": 67076,
+      "dropped_cold_start_edges": 7430,
+      "model_status": "ready",
+      "candidate_count": 1089446,
+      "evaluation_rows": 119292,
+      "evaluation_positive_rate": 0.5,
+      "candidate_positive_rate": 0.0066152889,
+      "negative_ratio": 1.0,
+      "hard_negative_fraction": 0.0,
+      "train_negative_edges": 283300,
+      "test_negative_edges": 59646
+    },
+    "metrics": {
+      "roc_auc": 0.6645109511,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.0016765584,
+      "map": 0.7159634066
+    },
+    "baselines": [
+      {
+        "model": "Common Neighbors",
+        "roc_auc": 0.4743998229417651,
+        "precision_at_k": 0.38,
+        "recall_at_k": 0.0006370921771786,
+        "map": 0.4830531291204483
+      },
+      {
+        "model": "Jaccard",
+        "roc_auc": 0.4842605377921827,
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.0008382791804982,
+        "map": 0.4918804359625071
+      },
+      {
+        "model": "Adamic-Adar",
+        "roc_auc": 0.4746925096509536,
+        "precision_at_k": 0.4,
+        "recall_at_k": 0.0006706233443986,
+        "map": 0.4808563705215108
+      },
+      {
+        "model": "Resource Allocation",
+        "roc_auc": 0.4763285621471997,
+        "precision_at_k": 0.34,
+        "recall_at_k": 0.0005700298427388,
+        "map": 0.4828723182713303
+      },
+      {
+        "model": "Preferential Attachment",
+        "roc_auc": 0.4512774476925962,
+        "precision_at_k": 0.28,
+        "recall_at_k": 0.000469436341079,
+        "map": 0.4673715655035643
+      },
+      {
+        "model": "Salton Index",
+        "roc_auc": 0.4925070499917142,
+        "precision_at_k": 0.52,
+        "recall_at_k": 0.0008718103477182,
+        "map": 0.4988745470821462
+      },
+      {
+        "model": "Sorensen Index",
+        "roc_auc": 0.4842605377921827,
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.0008382791804982,
+        "map": 0.4918804359625071
+      },
+      {
+        "model": "Hub Promoted Index",
+        "roc_auc": 0.50237168625609,
+        "precision_at_k": 0.7,
+        "recall_at_k": 0.0011735908526975,
+        "map": 0.5151122636360128
+      },
+      {
+        "model": "Hub Depressed Index",
+        "roc_auc": 0.4818629764159435,
+        "precision_at_k": 0.52,
+        "recall_at_k": 0.0008718103477182,
+        "map": 0.4898631713032309
+      },
+      {
+        "model": "Leicht-Holme-Newman",
+        "roc_auc": 0.5187473251479126,
+        "precision_at_k": 0.78,
+        "recall_at_k": 0.0013077155215773,
+        "map": 0.53041052869102
+      },
+      {
+        "model": "XGBoost",
+        "roc_auc": 0.6645109510686253,
+        "precision_at_k": 1.0,
+        "recall_at_k": 0.0016765583609965,
+        "map": 0.7159634065876472
+      }
+    ]
+  },
+  "community": {
+    "primary_method": "leiden",
+    "primary_seed": 42,
+    "resolution": 1.0,
+    "graph_nodes": 46746,
+    "graph_edges": 775087,
+    "community_count": 30,
+    "modularity": 0.4078322445,
+    "coverage": 0.53683651,
+    "performance": 0.7193025888,
+    "largest_community_size": 22052,
+    "singleton_communities": 0,
+    "median_community_size": 2.0
+  },
+  "small_world": {
+    "source": "data\\raw\\social_graph_train.csv",
+    "analysis_parameters": {
+      "seed": 42,
+      "path_samples": 512,
+      "clustering_samples": 4096,
+      "course_models": [
+        "random_graph_model",
+        "preferential_attachment_model",
+        "small_world_model"
+      ],
+      "deprecated_degree_preserving_swaps": 100000,
+      "notes": [
+        "The graph is treated as undirected and unweighted for small-world metrics.",
+        "Path length is estimated on the largest connected component from sampled BFS sources.",
+        "Set clustering_samples=0 to compute exact average clustering.",
+        "Course model comparisons use Erdos-Renyi, Barabasi-Albert, and Watts-Strogatz graphs at comparable graph scale."
+      ]
+    },
+    "graph": {
+      "nodes": 46746,
+      "edges": 775087,
+      "components": 16,
+      "largest_component_nodes": 46714,
+      "largest_component_edges": 775068,
+      "largest_component_share": 0.9993154494502203,
+      "average_degree_lcc": 33.1835424069872,
+      "density_lcc": 0.0007103706121847709
+    },
+    "observed": {
+      "average_clustering": 0.4393733615807577,
+      "clustering_standard_error": 0.005344949587553411,
+      "clustering_samples": 4096,
+      "clustering_method": "sampled_nodes",
+      "transitivity": 0.02699926111583656,
+      "sample_average_shortest_path_length": 2.7189249379187808,
+      "sample_average_shortest_path_standard_error": 0.01736118307612032,
+      "path_samples": 512
+    },
+    "course_models": {
+      "random_graph_model": {
+        "model_type": "Erdos-Renyi random graph",
+        "target_nodes": 46714,
+        "target_edges": 775068,
+        "largest_component_nodes": 46714,
+        "largest_component_edges": 775068,
+        "average_clustering": 0.0007260069804866571,
+        "clustering_standard_error": 1.934625707288305e-05,
+        "clustering_samples": 4096,
+        "clustering_method": "sampled_nodes",
+        "transitivity": 0.0007055390513200806,
+        "sample_average_shortest_path_length": 3.4289588986202983,
+        "sample_average_shortest_path_standard_error": 0.003078964091583344,
+        "path_samples": 512
+      },
+      "preferential_attachment_model": {
+        "model_type": "Barabasi-Albert preferential attachment",
+        "m": 17,
+        "largest_component_nodes": 46714,
+        "largest_component_edges": 793849,
+        "average_clustering": 0.004851406458346236,
+        "clustering_standard_error": 8.767182463214311e-05,
+        "clustering_samples": 4096,
+        "clustering_method": "sampled_nodes",
+        "transitivity": 0.0044834519839719025,
+        "sample_average_shortest_path_length": 3.0432720900097405,
+        "sample_average_shortest_path_standard_error": 0.005607764601946144,
+        "path_samples": 512
+      },
+      "small_world_model": {
+        "model_type": "Watts-Strogatz small-world",
+        "k": 34,
+        "rewiring_probability": 0.1,
+        "largest_component_nodes": 46714,
+        "largest_component_edges": 794138,
+        "average_clustering": 0.531916033709765,
+        "clustering_standard_error": 0.0009549295250653034,
+        "clustering_samples": 4096,
+        "clustering_method": "sampled_nodes",
+        "transitivity": 0.5293102457013946,
+        "sample_average_shortest_path_length": 4.2512229766071545,
+        "sample_average_shortest_path_standard_error": 0.0030508132713153147,
+        "path_samples": 512
+      }
+    },
+    "small_world": {
+      "sigma_vs_random_graph_model": 763.2344904692683,
+      "sigma_vs_preferential_attachment_model": 101.37004187295318,
+      "sigma_vs_small_world_model": 1.2915383535886176,
+      "supported": true,
+      "interpretation": "Small-world evidence is strongest when Moltbook has much higher clustering than the random graph model while retaining short average path lengths. Preferential attachment and Watts-Strogatz are included as course-model references."
+    },
+    "timing_seconds": {
+      "total": 411.06628036499023,
+      "observed_clustering": 216.30695366859436,
+      "observed_path_sampling": 73.60304117202759,
+      "course_models_total": 114.09350371360779,
+      "random_graph_model": 33.57748341560364,
+      "preferential_attachment_model": 42.18868160247803,
+      "small_world_model": 32.71472978591919
+    }
+  },
+  "community_sizes": [
+    22052,
+    6689,
+    5468,
+    4647,
+    4387,
+    3428,
+    21,
+    4,
+    4,
+    4,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "network_sample": {
+    "selection": "600 strongest raw non-self aggregate edges, pandas nlargest order",
+    "layout_seed": 42,
+    "nodes": [
+      {
+        "position": [
+          0.16667705699963037,
+          0.2286939507152478
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17372507336264487,
+          0.19473954431802562
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.06420726021407422,
+          -0.9345771423655261
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.11948790100550626,
+          0.25422558669750595
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2258374845204245,
+          0.31470442866506293
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.594004048288238,
+          -0.6711311167044804
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.2286351099929994,
+          0.2052080278860705
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.431703300561691,
+          -0.788329127900778
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.1450508151901801,
+          0.21794403662886125
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6224232848090233,
+          -0.629322551987375
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.14501518491433257,
+          0.12320923375366213
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12761295820155555,
+          0.12801748517075234
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1293830154124913,
+          0.26795805980512766
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13886831311272574,
+          0.22294206710388448
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.22177819024088075,
+          -0.9613173567708118
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          0.25235159139693775,
+          0.26105854198899575
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2083243640068098,
+          0.33136609126740035
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17459407807729313,
+          0.1263448911791763
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1224850852918904,
+          0.12155593774348297
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.20604959230660325,
+          0.20769896935043602
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.09266969194425576,
+          0.15661132317001025
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.14987333360708086,
+          0.2585484901908895
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.0826654796588614,
+          0.18617850336549183
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.08489938938611266,
+          0.15375844631949293
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1357908375874673,
+          0.12446527120324356
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          0.18167497946285194,
+          0.1315972736905522
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.23627094514359656,
+          0.3018540149144017
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.04625588950356407,
+          0.31446608232532175
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.16474126949788684,
+          0.31268326254046147
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15401242185801556,
+          0.20882671448062154
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19439339906050246,
+          0.17349218172734646
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1693543810961228,
+          0.13273231967339827
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1853849378155431,
+          0.3165085735789927
+        ],
+        "community": 5
+      },
+      {
+        "position": [
+          0.09814388734946307,
+          0.1763251972144021
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21913754808626837,
+          0.32983649359233047
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13054530842124978,
+          0.11820713846338815
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1377481476532866,
+          0.213097712721857
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19665637430539765,
+          0.3167861983207062
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2613560061759325,
+          0.2578369764134142
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.25831342046903333,
+          0.24952547684572612
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17492765773107177,
+          0.11868148381149499
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12858010889782703,
+          0.13619441614602268
+        ],
+        "community": 3
+      },
+      {
+        "position": [
+          0.263425053858337,
+          0.2319345550771099
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1626044346292823,
+          0.20718830554117523
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17224917355361918,
+          0.2123144692529217
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.14958738898975915,
+          0.2659382073162688
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2030227545511756,
+          0.22472225639052187
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13386198139686908,
+          0.264492034854462
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21326749494247466,
+          0.20167097361432326
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13863480389438285,
+          0.2006917636523868
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.0896560271062914,
+          0.14691562699671717
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15347048049637468,
+          0.2178127750447917
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.2186053420040379,
+          0.16913993362143248
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.16230585080907056,
+          0.24877168717949938
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.27194821316511897,
+          0.22889048975714232
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.29367118735235437,
+          0.08623094078876799
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          0.21284366033553712,
+          0.22903895692820503
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5391248077675663,
+          -0.6206541932867661
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.25655552942637644,
+          0.2679751140696422
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.20370497615933494,
+          0.2155732543401782
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17165728103116965,
+          0.22104328009834529
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.11946634186721479,
+          0.1329567143322403
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.08677033486835224,
+          0.16526424114585117
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.08453662553063396,
+          0.20441415719741635
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.14624128457323837,
+          0.20113489823287078
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.11174030047119142,
+          0.1584250953444637
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1864220444855603,
+          0.1859663471087018
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.27011140664278205,
+          0.25651549861741096
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13064383405365348,
+          0.2599135092262706
+        ],
+        "community": 3
+      },
+      {
+        "position": [
+          0.17098602390111034,
+          0.2618515133834279
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.0844832483182051,
+          0.2324680302855313
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.11990782562596769,
+          0.15162825239639374
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.11827142898151229,
+          0.14208012922731408
+        ],
+        "community": 3
+      },
+      {
+        "position": [
+          0.21773522375815302,
+          0.22196852173758708
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.10408202295519056,
+          0.14229190883517961
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          -0.557767740142876,
+          -0.6916797711826815
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.16368247591861312,
+          0.19876093262458572
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.05509632148839296,
+          -0.8921468263170229
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.21911881960983348,
+          0.3085655457993705
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19346544369202795,
+          0.24808228600298993
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6420540481319882,
+          -0.7712496968640988
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.23468191149341586,
+          0.28785220593754396
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13428328970868555,
+          0.22945003305909809
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5619003586436631,
+          -0.7027475617933203
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.03263966550062516,
+          -0.7982517567053093
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.2546142931450593,
+          0.18350847842254867
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          0.1993305704938411,
+          0.1878985253299427
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5957428433062665,
+          -0.577271183761624
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.2516155132117319,
+          0.2837620798968697
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1557736563847163,
+          0.12271057852115218
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13934871178132052,
+          0.1317520884207645
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18900101328090657,
+          0.2265923033026494
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15503752549461175,
+          0.25179200665706586
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.044413851412237144,
+          -0.8483418249348732
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.2994828278671186,
+          0.0934142448925619
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          -0.6474371591116662,
+          -0.7070852976641882
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.22321318358597614,
+          0.3231096920959861
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2142574733986297,
+          0.16690041419926355
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.05343987133629265,
+          0.3194417647334339
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.2413401664430987,
+          0.2950824789464327
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.24653513514523223,
+          0.2732208821952442
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5825843864892913,
+          -0.5299597436062631
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.03611314149787182,
+          0.29386577945743747
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18892469836035775,
+          0.32429500514487575
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.16564910299142888,
+          0.3244635239136367
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17742975163897973,
+          0.2290599384260232
+        ],
+        "community": 3
+      },
+      {
+        "position": [
+          0.1595193045523805,
+          0.13339763481379213
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.26661340182193083,
+          0.26494998707537665
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.39320066912090496,
+          -0.714675336646911
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.22901593861044606,
+          0.30642713314299963
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.4210068987425712,
+          -0.7586268694035758
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.11592606187884846,
+          0.2494922575437271
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.098449442793193,
+          0.14904423855571464
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.14884889900912862,
+          0.1155172503102238
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2082173801564159,
+          0.3130203497060241
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.24207316163200232,
+          0.2823023613715655
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.25809132240299887,
+          0.29045328233694895
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.28606577076044587,
+          0.08113543045232596
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          0.27163684004475586,
+          0.23682207276877823
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13776415903541667,
+          0.14062907155660317
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5195290476004742,
+          -0.626112994755704
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.22615620389717103,
+          0.2187525880518465
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19996631032488896,
+          0.3324571256833467
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.16596662031881113,
+          0.2555104561377603
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2645928598883423,
+          0.29475311391971193
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17341913084913618,
+          0.1768266115547321
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13973477131031226,
+          0.11614962475928173
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.03804996975161472,
+          0.30239829310656324
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21023709104550337,
+          0.2215415515981475
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2141701620503647,
+          0.18302650724274325
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19356157331544768,
+          0.23943494021859524
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.08971635019896443,
+          0.17356694487922544
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18152819695976827,
+          0.22034209325161933
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.07953713294446194,
+          0.2123354125630324
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18765973737196956,
+          0.17227693683076084
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2027175998099925,
+          0.2500515819290601
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.6544401467117472,
+          0.5827976992682626
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.16718920018607986,
+          0.18048836970466553
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.544715164323197,
+          -0.6457853138461978
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.0755243997492757,
+          0.20481037109509148
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1664226809865732,
+          0.1168441794883881
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.20073723293245674,
+          0.17502400722643988
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1234234633567197,
+          0.2356559939704401
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18936255811973676,
+          0.1971687087958572
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1906019836311777,
+          0.3322035970316636
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.146447841391229,
+          0.19317879094950358
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21501504177451852,
+          0.2079506363035016
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12578187222601897,
+          0.26370345167588194
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2562095274023001,
+          0.27664526138776624
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.26785770667455255,
+          0.24760101539943577
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1279679862247691,
+          0.22496208451581
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5875906475202685,
+          -0.622852572109336
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.24540715954478526,
+          0.3048766159960618
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21170372588509406,
+          0.19517347148460887
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.24892069300932332,
+          0.29181608058862096
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2755911827196501,
+          0.24308663760064697
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.14499760626657734,
+          0.243395442666466
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.22058245368420798,
+          0.2990844592109792
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2050653830845786,
+          0.1926761067898558
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13188022660134868,
+          0.2991596377553423
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1385364202695491,
+          0.26156525088561916
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18159380880309492,
+          0.19169373378152815
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21441062162284322,
+          0.2375020421039331
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17254868412196492,
+          0.20339146246003
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19235382713115282,
+          0.18989662765448173
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18342682828582477,
+          0.24592380717485265
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18708956904677168,
+          0.17884625274309396
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.179416654384379,
+          0.1822870529722527
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18864686756128823,
+          0.21494612897412804
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2013277640570138,
+          0.18153713296382168
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.20529959725418306,
+          0.20045196226927067
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.10114207782029294,
+          0.13413724129787732
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.16385650081977152,
+          0.2642995376964819
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12446053829423036,
+          0.24360631945929442
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.23845175195169893,
+          0.31073826279522127
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5476719822663303,
+          -0.6152386545859424
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.21483233676165525,
+          0.18941325992543462
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17903411602039535,
+          0.32250667359399526
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17303780649235942,
+          0.32832815795619913
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15781844237296733,
+          0.11517631815765483
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.24094148660587875,
+          0.31965857474401704
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.23085262259960537,
+          0.32538615839861035
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.27616859933511734,
+          0.26201364079065137
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18091953880136613,
+          0.20983248138148441
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18031036752378637,
+          0.17432739430649927
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.10248953320606807,
+          0.15674371720669236
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.1401524752431843,
+          0.23676389567215503
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.0949506497910665,
+          0.14036502707139073
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.22102423607086763,
+          0.18744949543736117
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.22235185431010418,
+          0.20834179795329444
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15667728093996094,
+          0.23359023493357525
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19443242579583705,
+          0.25665397211752755
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2537943110248904,
+          0.30832334306221354
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          -0.599122749839397,
+          -0.6813936265304852
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.13098730491135868,
+          0.2455675962465836
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.4434245658691733,
+          -0.7811344120671059
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.07427861458648732,
+          0.18693683530848287
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.08930377639809564,
+          0.19387004167710978
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.24528238088773338,
+          0.12062187246835249
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.0984148236979662,
+          0.2694234733951777
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.9999999999999999,
+          0.12424459995328148
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5728226277248789,
+          -0.6541282902977906
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.1858900078263071,
+          0.26263511091654224
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.07073684196586587,
+          -0.9653727697103749
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.14806246700821496,
+          0.1372800470412231
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17045943962381896,
+          0.2459488622034388
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2197063250209299,
+          0.23182645563074689
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2653425239385573,
+          0.2733606832595687
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2663836242156998,
+          0.22259143670395326
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.20977197615164062,
+          0.24356248480956236
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.6573028368361856,
+          0.5688064421524769
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.10460049534727685,
+          0.16708433113764898
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12880135188356362,
+          0.2120058855894435
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18559629673836936,
+          0.2541704817253202
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.20981430358897576,
+          0.1645482371155823
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.09190517768274896,
+          0.18429260140433
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2766043553398722,
+          0.2517470630398585
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.14893201785150822,
+          0.23610165374727404
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18183159983779904,
+          0.33070841791625605
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.2077916712379353,
+          0.18624411687481335
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.07474399534504877,
+          0.17803881811284056
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12826674398866247,
+          0.1453651393823975
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17748071459595918,
+          0.2392632655275067
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2741998570892355,
+          0.2703611432618206
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.26230951553220627,
+          0.24079520688872907
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15449787402883394,
+          0.19707037866789148
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15880715632772943,
+          0.2253090122522553
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15320322833804378,
+          0.24374648718664582
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12472304104046554,
+          0.21875890773098114
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19404894012490193,
+          0.18119522268326638
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13253208846433628,
+          0.21898629703120853
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.27207164431173864,
+          0.27884001587836305
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.26273367269257253,
+          0.28238419514049723
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.2471905246844332,
+          0.31363787445344826
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.20601236244835644,
+          0.2329718042746632
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.7084995262818653,
+          -0.6892742907789761
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.7074130898279242,
+          -0.6171461380575403
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.16895260703864717,
+          0.23690308522155962
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.19046289306335062,
+          0.3096325978290226
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1394188556953394,
+          0.26816743262202586
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5593684200541487,
+          -0.49157479342201166
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6236960601979479,
+          -0.6568258736770411
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6620992381828474,
+          -0.5655214325080469
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6084910907400045,
+          -0.6917542015318643
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.1836901904722466,
+          0.12294314998360585
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15797736717067962,
+          0.2584711535568361
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6100271251613372,
+          -0.6804213411963378
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5772064141087527,
+          -0.69713304969898
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6570074089258794,
+          -0.8072675654093178
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.1904376650282345,
+          0.1292525303485145
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12613763661264757,
+          0.2500228167402599
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5473479090667126,
+          -0.6656478620873877
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.21923973321850912,
+          0.19532454451972409
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5306004010849036,
+          -0.6357762664290847
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.19560350951856947,
+          0.2204269397580244
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6589032893754898,
+          -0.6132081583549616
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5514370192403274,
+          -0.48270168715511813
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.618760468266651,
+          -0.6188426657112551
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5568313399182754,
+          -0.5628910242683338
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.13085335612574142,
+          0.25388261159999015
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.4563435414349271,
+          -0.6237941318320313
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.522405748584194,
+          -0.6404952661045633
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.526291586092994,
+          -0.6677881303025616
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6681913287689224,
+          -0.7333140695803136
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.08266664131145395,
+          0.1773155223027902
+        ],
+        "community": 3
+      },
+      {
+        "position": [
+          -0.5973961066021184,
+          -0.5970088632484954
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.24865349074387763,
+          0.13136731137533916
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          -0.5353754696267624,
+          -0.6118675207180024
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.16443951583573332,
+          0.12475797837061973
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5522032723841047,
+          -0.7034769858167655
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5746451842017144,
+          -0.5534914525404286
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.2800204266816159,
+          0.06763991516448897
+        ],
+        "community": 3
+      },
+      {
+        "position": [
+          -0.5463377523531724,
+          -0.695939429649299
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.14264819751425184,
+          0.22983227971477105
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5071751961056679,
+          -0.6492805506405745
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.12546160163945924,
+          0.2561387896790321
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18144578694009017,
+          0.2004256959699922
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21986894914181238,
+          0.214986719327572
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6145622320769284,
+          -0.6583840004405506
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.16278520151706585,
+          0.21645784842144206
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6116009483791767,
+          -0.6050213193223705
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6299228508498113,
+          -0.6726488905337534
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.587243080369356,
+          -0.6892062114260706
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5810870295695217,
+          -0.7082860040045162
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.22816564586695606,
+          0.2122581798138716
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.13491396763826313,
+          0.2707706459973855
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6105098846460553,
+          -0.6514636622672427
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.20246923687546545,
+          0.24076728756169377
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17691787274694656,
+          0.2671948162026828
+        ],
+        "community": 3
+      },
+      {
+        "position": [
+          0.20768208441572286,
+          0.17914707941011704
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.16097256858519093,
+          0.2404601654740511
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6695422741776065,
+          -0.6106239491165963
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5696208724652492,
+          -0.6897642451633607
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5984111256595773,
+          -0.6929994106156873
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.570392868673287,
+          -0.7061079879794752
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.7440896467010433,
+          -0.6529121276961769
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.994124519112216,
+          0.11159301923586844
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.2236400819001055,
+          0.22547699490255713
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5663344007442884,
+          -0.769461372674401
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.11829759486762778,
+          0.23248453548814813
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1774686703682847,
+          0.3116139488267559
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6825341665465199,
+          -0.6509185191225413
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.1338467079618559,
+          0.2063725816458188
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1712773566127663,
+          0.3178599303249169
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2102921379903663,
+          -0.9329375672113833
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          0.12148357426246525,
+          0.259901344270757
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5973174310875384,
+          -0.6330225863424424
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.1971079831741648,
+          0.23115526040434936
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.11973715884440507,
+          0.24008740033484338
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17307893898806503,
+          0.18632736873605638
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          0.11533203551882332,
+          0.12517662847019007
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.11082756174416662,
+          0.13661189551692887
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1510203388965623,
+          0.12945204651482586
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6958789449153854,
+          -0.6146470465814317
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.16048469864487103,
+          0.183790168531605
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5329617108601632,
+          -0.6272748875265721
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.13485323959785764,
+          0.24984361588443305
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.614488131356319,
+          -0.509097289048306
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.7039695843144352,
+          -0.6023127644645233
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.10819985596229907,
+          0.12894633950119277
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6177352671974735,
+          -0.7175834976219719
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.15890851438218226,
+          0.3203381425112469
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2333886111866266,
+          0.3176734502773828
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.22876879347998708,
+          0.2950836280335104
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21187286432830035,
+          0.21412882123474547
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.08036082905807057,
+          0.1609002013737407
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6254793751693676,
+          -0.6373650861806274
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.11489182478366315,
+          0.23694479042381159
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6388801249382876,
+          -0.6341558472228201
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.19695817109417657,
+          0.21112502618339465
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17498901196517427,
+          0.2520155480557343
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19753363293454893,
+          0.20338083148819786
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.16548184416471273,
+          0.1906359299374926
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.12073628525856907,
+          0.24757880402456056
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5973982053121454,
+          -0.7028565542274241
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.1610081878965425,
+          0.27175903915661975
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5928315838667771,
+          -0.5004151039278447
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.07354614426045,
+          0.19587119224777802
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5762814090170939,
+          -0.5883683638282129
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5236003655257884,
+          -0.6500153043477869
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.22106716966196507,
+          0.20165866927644138
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.19775106420179306,
+          0.3254105678133133
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          -0.5389066364079768,
+          -0.6815035295259789
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.7006369260210934,
+          -0.6399712746387768
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.22740490057914325,
+          0.19879484856895044
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6630758248590947,
+          -0.5972337843347723
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.12842367211709882,
+          0.2398957376219086
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.11499845531812768,
+          0.24331772623111583
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.20080305511601812,
+          0.30790552061424287
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6126479622127738,
+          -0.6401755498451948
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6695200008453338,
+          -0.6666436567039208
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6548651925966767,
+          -0.6299720318773513
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.16887977639044618,
+          0.27001112037508856
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6143744036521914,
+          -0.48119832474546936
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5633787671804977,
+          -0.67659661711931
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.535896290014678,
+          -0.6646246602034541
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.19787759371135455,
+          0.19599547753177227
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6251186990173901,
+          -0.5540700673360134
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5715414062040745,
+          -0.48622113962991886
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.608896471622437,
+          -0.6335525337860359
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5545546172595598,
+          -0.5997550383592319
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.1475638929552396,
+          0.25095549557261965
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.05133809864804149,
+          -0.8657551649161778
+        ],
+        "community": 1
+      },
+      {
+        "position": [
+          -0.6357861460433669,
+          -0.6475667580139578
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.5656780803610774,
+          -0.7231100802716363
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.044652334336741116,
+          0.30672263123033916
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5381052870211944,
+          -0.6912425240310404
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6261489495076581,
+          -0.5852077800456555
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.18564088217013616,
+          0.23495170363388027
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6047028034797575,
+          -0.5027386574393802
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.11004584583214369,
+          0.14849881430490833
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2520725973645407,
+          0.2993526301639489
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21624564976636196,
+          0.31725686114601376
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15660542174207376,
+          0.2657506874086268
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2689480313731068,
+          0.2872256083355049
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.07791426458253127,
+          0.16939511863994008
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5803044359127847,
+          -0.6790652991794357
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.22217465096972022,
+          0.17495689328729977
+        ],
+        "community": 2
+      },
+      {
+        "position": [
+          0.21081421231307998,
+          0.3035638231789836
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.2051847551985506,
+          0.3213970212986516
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.587825803791543,
+          -0.701527661387395
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          -0.6115048947872367,
+          -0.5255643008457659
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.14482116776354487,
+          0.20916246953247616
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5234400451763054,
+          -0.6146000868036974
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.1528829744796635,
+          0.27194876485375313
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.21283426773703354,
+          0.3250388340813068
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.15490060642840792,
+          0.1890018225040203
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.22525425596950688,
+          0.19267660984025214
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.17846569567112272,
+          0.2592724819175993
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.25968476468891977,
+          0.30152599494733906
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.5506737727197809,
+          -0.6822076477652514
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.15463307227933587,
+          0.3139695813785581
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.08119800293310483,
+          0.19582735607805135
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.18920970946749469,
+          0.20562613439958705
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.1495895483778202,
+          0.22630099757363287
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          -0.6236308764818375,
+          -0.6151470854647262
+        ],
+        "community": 4
+      },
+      {
+        "position": [
+          0.13661002024319063,
+          0.25613958191330305
+        ],
+        "community": 6
+      },
+      {
+        "position": [
+          0.09568059867351762,
+          0.16514487037192738
+        ],
+        "community": 6
+      }
+    ],
+    "edges": [
+      [
+        336,
+        101
+      ],
+      [
+        101,
+        240
+      ],
+      [
+        101,
+        369
+      ],
+      [
+        101,
+        358
+      ],
+      [
+        101,
+        265
+      ],
+      [
+        101,
+        338
+      ],
+      [
+        101,
+        317
+      ],
+      [
+        101,
+        256
+      ],
+      [
+        101,
+        87
+      ],
+      [
+        281,
+        201
+      ],
+      [
+        281,
+        350
+      ],
+      [
+        201,
+        359
+      ],
+      [
+        201,
+        87
+      ],
+      [
+        201,
+        354
+      ],
+      [
+        201,
+        120
+      ],
+      [
+        201,
+        265
+      ],
+      [
+        201,
+        9
+      ],
+      [
+        201,
+        366
+      ],
+      [
+        201,
+        257
+      ],
+      [
+        201,
+        342
+      ],
+      [
+        201,
+        175
+      ],
+      [
+        201,
+        326
+      ],
+      [
+        201,
+        282
+      ],
+      [
+        201,
+        274
+      ],
+      [
+        201,
+        364
+      ],
+      [
+        201,
+        278
+      ],
+      [
+        201,
+        306
+      ],
+      [
+        201,
+        383
+      ],
+      [
+        201,
+        261
+      ],
+      [
+        201,
+        395
+      ],
+      [
+        201,
+        241
+      ],
+      [
+        201,
+        334
+      ],
+      [
+        201,
+        360
+      ],
+      [
+        201,
+        380
+      ],
+      [
+        201,
+        262
+      ],
+      [
+        201,
+        253
+      ],
+      [
+        201,
+        243
+      ],
+      [
+        201,
+        272
+      ],
+      [
+        201,
+        138
+      ],
+      [
+        201,
+        338
+      ],
+      [
+        201,
+        390
+      ],
+      [
+        201,
+        363
+      ],
+      [
+        201,
+        193
+      ],
+      [
+        201,
+        355
+      ],
+      [
+        201,
+        151
+      ],
+      [
+        201,
+        286
+      ],
+      [
+        201,
+        349
+      ],
+      [
+        201,
+        320
+      ],
+      [
+        201,
+        294
+      ],
+      [
+        201,
+        57
+      ],
+      [
+        201,
+        83
+      ],
+      [
+        201,
+        339
+      ],
+      [
+        201,
+        5
+      ],
+      [
+        201,
+        246
+      ],
+      [
+        201,
+        283
+      ],
+      [
+        201,
+        75
+      ],
+      [
+        201,
+        251
+      ],
+      [
+        201,
+        315
+      ],
+      [
+        201,
+        267
+      ],
+      [
+        201,
+        292
+      ],
+      [
+        201,
+        293
+      ],
+      [
+        201,
+        269
+      ],
+      [
+        201,
+        376
+      ],
+      [
+        201,
+        247
+      ],
+      [
+        359,
+        328
+      ],
+      [
+        359,
+        395
+      ],
+      [
+        55,
+        266
+      ],
+      [
+        266,
+        94
+      ],
+      [
+        266,
+        225
+      ],
+      [
+        266,
+        377
+      ],
+      [
+        266,
+        85
+      ],
+      [
+        266,
+        117
+      ],
+      [
+        77,
+        93
+      ],
+      [
+        77,
+        362
+      ],
+      [
+        77,
+        2
+      ],
+      [
+        93,
+        84
+      ],
+      [
+        87,
+        258
+      ],
+      [
+        87,
+        395
+      ],
+      [
+        87,
+        381
+      ],
+      [
+        87,
+        357
+      ],
+      [
+        87,
+        367
+      ],
+      [
+        351,
+        280
+      ],
+      [
+        351,
+        350
+      ],
+      [
+        351,
+        328
+      ],
+      [
+        351,
+        255
+      ],
+      [
+        280,
+        270
+      ],
+      [
+        280,
+        241
+      ],
+      [
+        280,
+        151
+      ],
+      [
+        280,
+        265
+      ],
+      [
+        363,
+        350
+      ],
+      [
+        363,
+        328
+      ],
+      [
+        363,
+        255
+      ],
+      [
+        350,
+        235
+      ],
+      [
+        79,
+        194
+      ],
+      [
+        79,
+        285
+      ],
+      [
+        79,
+        384
+      ],
+      [
+        79,
+        142
+      ],
+      [
+        79,
+        385
+      ],
+      [
+        79,
+        386
+      ],
+      [
+        79,
+        177
+      ],
+      [
+        79,
+        53
+      ],
+      [
+        79,
+        252
+      ],
+      [
+        79,
+        387
+      ],
+      [
+        79,
+        275
+      ],
+      [
+        79,
+        184
+      ],
+      [
+        79,
+        188
+      ],
+      [
+        79,
+        388
+      ],
+      [
+        79,
+        279
+      ],
+      [
+        79,
+        299
+      ],
+      [
+        79,
+        259
+      ],
+      [
+        79,
+        68
+      ],
+      [
+        79,
+        205
+      ],
+      [
+        79,
+        163
+      ],
+      [
+        79,
+        169
+      ],
+      [
+        79,
+        322
+      ],
+      [
+        79,
+        146
+      ],
+      [
+        79,
+        45
+      ],
+      [
+        79,
+        48
+      ],
+      [
+        79,
+        46
+      ],
+      [
+        79,
+        38
+      ],
+      [
+        79,
+        52
+      ],
+      [
+        79,
+        170
+      ],
+      [
+        79,
+        97
+      ],
+      [
+        79,
+        69
+      ],
+      [
+        79,
+        49
+      ],
+      [
+        79,
+        346
+      ],
+      [
+        79,
+        284
+      ],
+      [
+        79,
+        250
+      ],
+      [
+        79,
+        213
+      ],
+      [
+        79,
+        0
+      ],
+      [
+        79,
+        116
+      ],
+      [
+        79,
+        331
+      ],
+      [
+        79,
+        21
+      ],
+      [
+        79,
+        166
+      ],
+      [
+        79,
+        183
+      ],
+      [
+        79,
+        73
+      ],
+      [
+        79,
+        305
+      ],
+      [
+        79,
+        323
+      ],
+      [
+        79,
+        333
+      ],
+      [
+        79,
+        115
+      ],
+      [
+        79,
+        67
+      ],
+      [
+        79,
+        254
+      ],
+      [
+        79,
+        44
+      ],
+      [
+        79,
+        393
+      ],
+      [
+        79,
+        394
+      ],
+      [
+        79,
+        86
+      ],
+      [
+        79,
+        208
+      ],
+      [
+        79,
+        168
+      ],
+      [
+        79,
+        309
+      ],
+      [
+        79,
+        92
+      ],
+      [
+        79,
+        121
+      ],
+      [
+        79,
+        132
+      ],
+      [
+        79,
+        324
+      ],
+      [
+        79,
+        316
+      ],
+      [
+        79,
+        43
+      ],
+      [
+        79,
+        172
+      ],
+      [
+        79,
+        158
+      ],
+      [
+        79,
+        173
+      ],
+      [
+        79,
+        81
+      ],
+      [
+        79,
+        123
+      ],
+      [
+        79,
+        307
+      ],
+      [
+        79,
+        202
+      ],
+      [
+        79,
+        300
+      ],
+      [
+        79,
+        332
+      ],
+      [
+        79,
+        227
+      ],
+      [
+        79,
+        148
+      ],
+      [
+        79,
+        8
+      ],
+      [
+        79,
+        12
+      ],
+      [
+        79,
+        109
+      ],
+      [
+        79,
+        54
+      ],
+      [
+        79,
+        105
+      ],
+      [
+        79,
+        51
+      ],
+      [
+        79,
+        176
+      ],
+      [
+        79,
+        76
+      ],
+      [
+        79,
+        111
+      ],
+      [
+        79,
+        214
+      ],
+      [
+        79,
+        100
+      ],
+      [
+        79,
+        161
+      ],
+      [
+        79,
+        209
+      ],
+      [
+        79,
+        228
+      ],
+      [
+        79,
+        36
+      ],
+      [
+        79,
+        314
+      ],
+      [
+        79,
+        16
+      ],
+      [
+        79,
+        356
+      ],
+      [
+        79,
+        47
+      ],
+      [
+        79,
+        389
+      ],
+      [
+        79,
+        19
+      ],
+      [
+        79,
+        207
+      ],
+      [
+        79,
+        147
+      ],
+      [
+        79,
+        327
+      ],
+      [
+        79,
+        64
+      ],
+      [
+        79,
+        230
+      ],
+      [
+        79,
+        224
+      ],
+      [
+        79,
+        154
+      ],
+      [
+        79,
+        162
+      ],
+      [
+        79,
+        1
+      ],
+      [
+        79,
+        174
+      ],
+      [
+        79,
+        191
+      ],
+      [
+        79,
+        143
+      ],
+      [
+        79,
+        329
+      ],
+      [
+        79,
+        340
+      ],
+      [
+        79,
+        107
+      ],
+      [
+        79,
+        223
+      ],
+      [
+        79,
+        352
+      ],
+      [
+        79,
+        239
+      ],
+      [
+        79,
+        134
+      ],
+      [
+        79,
+        373
+      ],
+      [
+        79,
+        125
+      ],
+      [
+        79,
+        164
+      ],
+      [
+        79,
+        330
+      ],
+      [
+        79,
+        226
+      ],
+      [
+        79,
+        361
+      ],
+      [
+        79,
+        347
+      ],
+      [
+        79,
+        308
+      ],
+      [
+        79,
+        297
+      ],
+      [
+        79,
+        290
+      ],
+      [
+        79,
+        152
+      ],
+      [
+        79,
+        150
+      ],
+      [
+        79,
+        13
+      ],
+      [
+        79,
+        78
+      ],
+      [
+        79,
+        156
+      ],
+      [
+        79,
+        181
+      ],
+      [
+        79,
+        99
+      ],
+      [
+        79,
+        216
+      ],
+      [
+        79,
+        238
+      ],
+      [
+        79,
+        233
+      ],
+      [
+        79,
+        348
+      ],
+      [
+        79,
+        178
+      ],
+      [
+        79,
+        159
+      ],
+      [
+        79,
+        378
+      ],
+      [
+        79,
+        85
+      ],
+      [
+        79,
+        206
+      ],
+      [
+        79,
+        165
+      ],
+      [
+        79,
+        237
+      ],
+      [
+        79,
+        122
+      ],
+      [
+        79,
+        30
+      ],
+      [
+        79,
+        212
+      ],
+      [
+        79,
+        59
+      ],
+      [
+        79,
+        229
+      ],
+      [
+        79,
+        160
+      ],
+      [
+        79,
+        60
+      ],
+      [
+        79,
+        219
+      ],
+      [
+        79,
+        344
+      ],
+      [
+        79,
+        37
+      ],
+      [
+        79,
+        153
+      ],
+      [
+        79,
+        189
+      ],
+      [
+        79,
+        15
+      ],
+      [
+        79,
+        218
+      ],
+      [
+        79,
+        128
+      ],
+      [
+        79,
+        341
+      ],
+      [
+        79,
+        222
+      ],
+      [
+        79,
+        96
+      ],
+      [
+        79,
+        396
+      ],
+      [
+        79,
+        335
+      ],
+      [
+        79,
+        4
+      ],
+      [
+        79,
+        234
+      ],
+      [
+        79,
+        180
+      ],
+      [
+        79,
+        302
+      ],
+      [
+        79,
+        382
+      ],
+      [
+        79,
+        58
+      ],
+      [
+        79,
+        104
+      ],
+      [
+        79,
+        155
+      ],
+      [
+        79,
+        273
+      ],
+      [
+        79,
+        377
+      ],
+      [
+        79,
+        287
+      ],
+      [
+        79,
+        114
+      ],
+      [
+        79,
+        82
+      ],
+      [
+        79,
+        182
+      ],
+      [
+        79,
+        245
+      ],
+      [
+        79,
+        167
+      ],
+      [
+        79,
+        56
+      ],
+      [
+        79,
+        6
+      ],
+      [
+        79,
+        379
+      ],
+      [
+        79,
+        129
+      ],
+      [
+        79,
+        391
+      ],
+      [
+        79,
+        374
+      ],
+      [
+        79,
+        186
+      ],
+      [
+        79,
+        26
+      ],
+      [
+        79,
+        303
+      ],
+      [
+        79,
+        91
+      ],
+      [
+        79,
+        157
+      ],
+      [
+        79,
+        130
+      ],
+      [
+        79,
+        321
+      ],
+      [
+        79,
+        145
+      ],
+      [
+        79,
+        372
+      ],
+      [
+        79,
+        39
+      ],
+      [
+        79,
+        288
+      ],
+      [
+        79,
+        144
+      ],
+      [
+        79,
+        3
+      ],
+      [
+        79,
+        66
+      ],
+      [
+        79,
+        368
+      ],
+      [
+        79,
+        29
+      ],
+      [
+        79,
+        289
+      ],
+      [
+        79,
+        28
+      ],
+      [
+        79,
+        135
+      ],
+      [
+        79,
+        231
+      ],
+      [
+        79,
+        32
+      ],
+      [
+        79,
+        190
+      ],
+      [
+        79,
+        217
+      ],
+      [
+        79,
+        34
+      ],
+      [
+        79,
+        371
+      ],
+      [
+        79,
+        137
+      ],
+      [
+        79,
+        124
+      ],
+      [
+        79,
+        276
+      ],
+      [
+        79,
+        277
+      ],
+      [
+        79,
+        42
+      ],
+      [
+        79,
+        118
+      ],
+      [
+        79,
+        232
+      ],
+      [
+        79,
+        88
+      ],
+      [
+        79,
+        141
+      ],
+      [
+        79,
+        149
+      ],
+      [
+        79,
+        192
+      ],
+      [
+        79,
+        103
+      ],
+      [
+        194,
+        225
+      ],
+      [
+        194,
+        199
+      ],
+      [
+        285,
+        225
+      ],
+      [
+        285,
+        199
+      ],
+      [
+        384,
+        225
+      ],
+      [
+        265,
+        328
+      ],
+      [
+        142,
+        225
+      ],
+      [
+        142,
+        199
+      ],
+      [
+        9,
+        395
+      ],
+      [
+        9,
+        255
+      ],
+      [
+        9,
+        328
+      ],
+      [
+        386,
+        225
+      ],
+      [
+        225,
+        167
+      ],
+      [
+        225,
+        123
+      ],
+      [
+        225,
+        111
+      ],
+      [
+        225,
+        47
+      ],
+      [
+        225,
+        333
+      ],
+      [
+        225,
+        23
+      ],
+      [
+        225,
+        53
+      ],
+      [
+        225,
+        147
+      ],
+      [
+        225,
+        168
+      ],
+      [
+        225,
+        0
+      ],
+      [
+        225,
+        173
+      ],
+      [
+        225,
+        44
+      ],
+      [
+        225,
+        206
+      ],
+      [
+        225,
+        158
+      ],
+      [
+        225,
+        302
+      ],
+      [
+        225,
+        305
+      ],
+      [
+        225,
+        275
+      ],
+      [
+        225,
+        56
+      ],
+      [
+        225,
+        73
+      ],
+      [
+        225,
+        35
+      ],
+      [
+        225,
+        162
+      ],
+      [
+        225,
+        264
+      ],
+      [
+        225,
+        214
+      ],
+      [
+        225,
+        63
+      ],
+      [
+        225,
+        259
+      ],
+      [
+        225,
+        183
+      ],
+      [
+        225,
+        188
+      ],
+      [
+        225,
+        189
+      ],
+      [
+        225,
+        163
+      ],
+      [
+        225,
+        21
+      ],
+      [
+        225,
+        277
+      ],
+      [
+        225,
+        213
+      ],
+      [
+        225,
+        396
+      ],
+      [
+        225,
+        153
+      ],
+      [
+        225,
+        346
+      ],
+      [
+        225,
+        69
+      ],
+      [
+        225,
+        311
+      ],
+      [
+        225,
+        25
+      ],
+      [
+        225,
+        299
+      ],
+      [
+        225,
+        66
+      ],
+      [
+        225,
+        161
+      ],
+      [
+        225,
+        324
+      ],
+      [
+        225,
+        13
+      ],
+      [
+        225,
+        92
+      ],
+      [
+        225,
+        59
+      ],
+      [
+        225,
+        170
+      ],
+      [
+        225,
+        6
+      ],
+      [
+        225,
+        187
+      ],
+      [
+        225,
+        330
+      ],
+      [
+        225,
+        143
+      ],
+      [
+        225,
+        172
+      ],
+      [
+        225,
+        33
+      ],
+      [
+        225,
+        64
+      ],
+      [
+        225,
+        3
+      ],
+      [
+        225,
+        105
+      ],
+      [
+        225,
+        250
+      ],
+      [
+        225,
+        65
+      ],
+      [
+        225,
+        156
+      ],
+      [
+        225,
+        370
+      ],
+      [
+        225,
+        316
+      ],
+      [
+        225,
+        68
+      ],
+      [
+        225,
+        388
+      ],
+      [
+        225,
+        387
+      ],
+      [
+        225,
+        160
+      ],
+      [
+        225,
+        11
+      ],
+      [
+        225,
+        327
+      ],
+      [
+        225,
+        361
+      ],
+      [
+        225,
+        227
+      ],
+      [
+        225,
+        397
+      ],
+      [
+        225,
+        119
+      ],
+      [
+        225,
+        347
+      ],
+      [
+        225,
+        191
+      ],
+      [
+        225,
+        40
+      ],
+      [
+        225,
+        179
+      ],
+      [
+        225,
+        70
+      ],
+      [
+        225,
+        335
+      ],
+      [
+        225,
+        125
+      ],
+      [
+        225,
+        375
+      ],
+      [
+        225,
+        382
+      ],
+      [
+        225,
+        276
+      ],
+      [
+        225,
+        51
+      ],
+      [
+        225,
+        329
+      ],
+      [
+        225,
+        368
+      ],
+      [
+        225,
+        134
+      ],
+      [
+        225,
+        169
+      ],
+      [
+        225,
+        215
+      ],
+      [
+        225,
+        132
+      ],
+      [
+        225,
+        290
+      ],
+      [
+        225,
+        150
+      ],
+      [
+        225,
+        237
+      ],
+      [
+        225,
+        393
+      ],
+      [
+        225,
+        245
+      ],
+      [
+        225,
+        19
+      ],
+      [
+        225,
+        121
+      ],
+      [
+        225,
+        128
+      ],
+      [
+        225,
+        184
+      ],
+      [
+        225,
+        239
+      ],
+      [
+        225,
+        8
+      ],
+      [
+        225,
+        60
+      ],
+      [
+        225,
+        219
+      ],
+      [
+        225,
+        49
+      ],
+      [
+        225,
+        164
+      ],
+      [
+        225,
+        205
+      ],
+      [
+        225,
+        45
+      ],
+      [
+        225,
+        43
+      ],
+      [
+        225,
+        48
+      ],
+      [
+        225,
+        166
+      ],
+      [
+        225,
+        319
+      ],
+      [
+        225,
+        46
+      ],
+      [
+        225,
+        97
+      ],
+      [
+        225,
+        309
+      ],
+      [
+        225,
+        126
+      ],
+      [
+        225,
+        308
+      ],
+      [
+        225,
+        249
+      ],
+      [
+        225,
+        24
+      ],
+      [
+        225,
+        331
+      ],
+      [
+        225,
+        139
+      ],
+      [
+        225,
+        273
+      ],
+      [
+        225,
+        146
+      ],
+      [
+        225,
+        314
+      ],
+      [
+        225,
+        141
+      ],
+      [
+        225,
+        113
+      ],
+      [
+        225,
+        52
+      ],
+      [
+        225,
+        377
+      ],
+      [
+        225,
+        61
+      ],
+      [
+        225,
+        31
+      ],
+      [
+        225,
+        140
+      ],
+      [
+        225,
+        196
+      ],
+      [
+        225,
+        394
+      ],
+      [
+        225,
+        36
+      ],
+      [
+        225,
+        12
+      ],
+      [
+        225,
+        234
+      ],
+      [
+        225,
+        30
+      ],
+      [
+        225,
+        90
+      ],
+      [
+        225,
+        307
+      ],
+      [
+        225,
+        288
+      ],
+      [
+        225,
+        186
+      ],
+      [
+        225,
+        373
+      ],
+      [
+        225,
+        252
+      ],
+      [
+        225,
+        204
+      ],
+      [
+        225,
+        221
+      ],
+      [
+        225,
+        254
+      ],
+      [
+        225,
+        130
+      ],
+      [
+        225,
+        20
+      ],
+      [
+        225,
+        76
+      ],
+      [
+        225,
+        284
+      ],
+      [
+        225,
+        50
+      ],
+      [
+        225,
+        229
+      ],
+      [
+        225,
+        244
+      ],
+      [
+        225,
+        145
+      ],
+      [
+        225,
+        131
+      ],
+      [
+        225,
+        165
+      ],
+      [
+        225,
+        202
+      ],
+      [
+        225,
+        344
+      ],
+      [
+        225,
+        279
+      ],
+      [
+        225,
+        129
+      ],
+      [
+        225,
+        230
+      ],
+      [
+        225,
+        356
+      ],
+      [
+        225,
+        135
+      ],
+      [
+        225,
+        1
+      ],
+      [
+        225,
+        106
+      ],
+      [
+        225,
+        312
+      ],
+      [
+        225,
+        211
+      ],
+      [
+        225,
+        297
+      ],
+      [
+        225,
+        18
+      ],
+      [
+        225,
+        82
+      ],
+      [
+        225,
+        89
+      ],
+      [
+        225,
+        217
+      ],
+      [
+        225,
+        197
+      ],
+      [
+        225,
+        112
+      ],
+      [
+        225,
+        171
+      ],
+      [
+        225,
+        325
+      ],
+      [
+        225,
+        185
+      ],
+      [
+        225,
+        352
+      ],
+      [
+        225,
+        287
+      ],
+      [
+        225,
+        17
+      ],
+      [
+        225,
+        392
+      ],
+      [
+        225,
+        212
+      ],
+      [
+        225,
+        71
+      ],
+      [
+        225,
+        10
+      ],
+      [
+        225,
+        91
+      ],
+      [
+        225,
+        226
+      ],
+      [
+        225,
+        332
+      ],
+      [
+        225,
+        137
+      ],
+      [
+        225,
+        289
+      ],
+      [
+        225,
+        209
+      ],
+      [
+        225,
+        133
+      ],
+      [
+        225,
+        29
+      ],
+      [
+        225,
+        337
+      ],
+      [
+        225,
+        190
+      ],
+      [
+        225,
+        22
+      ],
+      [
+        225,
+        222
+      ],
+      [
+        225,
+        62
+      ],
+      [
+        225,
+        41
+      ],
+      [
+        225,
+        176
+      ],
+      [
+        225,
+        74
+      ],
+      [
+        225,
+        86
+      ],
+      [
+        225,
+        340
+      ],
+      [
+        225,
+        268
+      ],
+      [
+        225,
+        220
+      ],
+      [
+        225,
+        228
+      ],
+      [
+        225,
+        72
+      ],
+      [
+        225,
+        310
+      ],
+      [
+        328,
+        326
+      ],
+      [
+        328,
+        286
+      ],
+      [
+        328,
+        241
+      ],
+      [
+        328,
+        343
+      ],
+      [
+        328,
+        301
+      ],
+      [
+        328,
+        278
+      ],
+      [
+        328,
+        257
+      ],
+      [
+        328,
+        349
+      ],
+      [
+        257,
+        367
+      ],
+      [
+        257,
+        395
+      ],
+      [
+        257,
+        255
+      ],
+      [
+        275,
+        199
+      ],
+      [
+        299,
+        199
+      ],
+      [
+        111,
+        199
+      ],
+      [
+        259,
+        199
+      ],
+      [
+        47,
+        199
+      ],
+      [
+        333,
+        199
+      ],
+      [
+        68,
+        199
+      ],
+      [
+        326,
+        255
+      ],
+      [
+        147,
+        199
+      ],
+      [
+        173,
+        199
+      ],
+      [
+        274,
+        260
+      ],
+      [
+        274,
+        262
+      ],
+      [
+        364,
+        298
+      ],
+      [
+        305,
+        199
+      ],
+      [
+        52,
+        198
+      ],
+      [
+        97,
+        198
+      ],
+      [
+        214,
+        198
+      ],
+      [
+        255,
+        395
+      ],
+      [
+        255,
+        318
+      ],
+      [
+        255,
+        236
+      ],
+      [
+        255,
+        242
+      ],
+      [
+        255,
+        313
+      ],
+      [
+        346,
+        199
+      ],
+      [
+        250,
+        199
+      ],
+      [
+        395,
+        345
+      ],
+      [
+        395,
+        349
+      ],
+      [
+        395,
+        306
+      ],
+      [
+        395,
+        291
+      ],
+      [
+        396,
+        199
+      ],
+      [
+        198,
+        271
+      ],
+      [
+        343,
+        313
+      ],
+      [
+        343,
+        295
+      ],
+      [
+        110,
+        195
+      ],
+      [
+        110,
+        108
+      ],
+      [
+        110,
+        7
+      ],
+      [
+        316,
+        199
+      ],
+      [
+        199,
+        327
+      ],
+      [
+        199,
+        98
+      ],
+      [
+        199,
+        27
+      ],
+      [
+        199,
+        127
+      ],
+      [
+        199,
+        102
+      ],
+      [
+        199,
+        365
+      ],
+      [
+        199,
+        12
+      ],
+      [
+        199,
+        160
+      ],
+      [
+        199,
+        347
+      ],
+      [
+        199,
+        159
+      ],
+      [
+        199,
+        308
+      ],
+      [
+        199,
+        70
+      ],
+      [
+        199,
+        239
+      ],
+      [
+        199,
+        3
+      ],
+      [
+        258,
+        360
+      ],
+      [
+        241,
+        95
+      ],
+      [
+        14,
+        304
+      ],
+      [
+        203,
+        2
+      ],
+      [
+        95,
+        320
+      ],
+      [
+        95,
+        263
+      ],
+      [
+        248,
+        80
+      ],
+      [
+        80,
+        320
+      ],
+      [
+        381,
+        353
+      ],
+      [
+        296,
+        200
+      ],
+      [
+        136,
+        210
+      ]
+    ],
+    "layout": "spring_layout, weight=None, k=0.22, iterations=300, seed=42"
+  }
+}

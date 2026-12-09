@@ -10,4 +10,7 @@ scripts create the required directories when run.
 
 The pipeline loaders prefer `data/raw/` and fall back to legacy CSVs directly
 under `data/` for compatibility.
-Follow the [setup instructions](../README.md#download-data) to rebuild the inputs.
+Follow the [setup instructions](../docs/usage.md#download-data) to rebuild the inputs.
+
+The portfolio uses a recorded local snapshot. See [data version and evaluation settings](../docs/data_version.md)
+and the [file manifest](../docs/data_manifest.json) for row counts and SHA-256 hashes.

@@ -1,0 +1,254 @@
+{
+  "recorded_on": "2026-12-09",
+  "recorded_on_meaning": "Date this provenance record was assembled from existing local files",
+  "data_snapshot_date": null,
+  "moltbook_source": "https://huggingface.co/datasets/takschdube/moltbook-dataset",
+  "upstream_revision": null,
+  "original_download_time": null,
+  "provenance_note": "Historical revision and download timestamp were not recorded. Local mtimes are filesystem metadata, not verified download dates. Hashes identify current local files only.",
+  "release_code_reference": "86e4124c0f6454ae7dac901b681cb628e0ed926a",
+  "historical_run_code_revision": null,
+  "files": [
+    {
+      "path": "data/processed/link_prediction_summary.json",
+      "sha256": "cce701f7480bbf87c19de03619e65dde15dbde6b8a5c5189899e0077cc6ce864",
+      "bytes": 494,
+      "local_mtime_utc": "2026-06-08T00:08:37.272477+00:00"
+    },
+    {
+      "path": "data/processed/link_metrics.json",
+      "sha256": "1b75d05c3b5706b6b82e5f4c4118bcff8841ace01c7f35c710090369d2a68ff7",
+      "bytes": 92,
+      "local_mtime_utc": "2026-06-08T00:08:37.133017+00:00"
+    },
+    {
+      "path": "data/processed/baseline_metrics.csv",
+      "sha256": "135b570e7d41bca176e2b452921e686d0a14bf6f9f694020b23314df3a8c3346",
+      "bytes": 943,
+      "local_mtime_utc": "2026-06-08T00:08:37.129004+00:00",
+      "columns": [
+        "model",
+        "roc_auc",
+        "precision_at_k",
+        "recall_at_k",
+        "map"
+      ],
+      "rows": 11
+    },
+    {
+      "path": "data/processed/reddit_reply/link_prediction_summary.json",
+      "sha256": "36c922c32f9c17d0bc207ef8771741f1079c311c87c6bd6c994f19d85b9ac59b",
+      "bytes": 483,
+      "local_mtime_utc": "2026-06-12T07:14:48.269953+00:00"
+    },
+    {
+      "path": "data/processed/reddit_reply/link_metrics.json",
+      "sha256": "54af4cfe65dbbfb91513f4b80a9aea010406c33e56b344c5cc8c82ee7e41f5ba",
+      "bytes": 91,
+      "local_mtime_utc": "2026-06-12T07:14:48.187436+00:00"
+    },
+    {
+      "path": "data/processed/reddit_reply/baseline_metrics.csv",
+      "sha256": "e5a8f35c0a5c073d5a2983dd1686d9fa32935b67674ea79eb889bd88342f10f7",
+      "bytes": 946,
+      "local_mtime_utc": "2026-06-12T07:14:48.184927+00:00",
+      "columns": [
+        "model",
+        "roc_auc",
+        "precision_at_k",
+        "recall_at_k",
+        "map"
+      ],
+      "rows": 11
+    },
+    {
+      "path": "data/processed/community_metrics.json",
+      "sha256": "2aaf9dea80ea84f5333110acb536cdae0da71bdd93f5f5892361cecd8b992b0f",
+      "bytes": 284,
+      "local_mtime_utc": "2026-06-07T17:11:17.704009+00:00"
+    },
+    {
+      "path": "data/processed/community_summary.csv",
+      "sha256": "7c682d27c0e1e91610ee23b555925169cf0b342beb332c5714a5a6e4124fe115",
+      "bytes": 1796,
+      "local_mtime_utc": "2026-06-07T17:11:17.696994+00:00",
+      "columns": [
+        "community",
+        "size",
+        "internal_edges",
+        "external_edges",
+        "density",
+        "avg_pagerank",
+        "top_node"
+      ],
+      "rows": 30
+    },
+    {
+      "path": "data/processed/community_assignments.csv",
+      "sha256": "21555f6fddfc523900005282188ca69dd9ff3e2eaad67d8e10ab40135feb34e3",
+      "bytes": 888411,
+      "local_mtime_utc": "2026-06-07T17:11:17.937378+00:00",
+      "columns": [
+        "node_id",
+        "community_label_propagation",
+        "community_leiden",
+        "community_louvain"
+      ],
+      "rows": 46746
+    },
+    {
+      "path": "data/processed/small_world_metrics.json",
+      "sha256": "eacafe0cd36b55a0fc9d2bf3dd023bedc43fc77a2ac080c335978964fe47faea",
+      "bytes": 4191,
+      "local_mtime_utc": "2026-06-10T14:05:35.452089+00:00"
+    },
+    {
+      "path": "data/processed/interaction_events.csv",
+      "sha256": "a87e5dcdc49134a6d1804032a4a75bae53be17d8555709191f05c28e55931969",
+      "bytes": 460253283,
+      "local_mtime_utc": "2026-06-01T15:31:42.757501+00:00",
+      "columns": [
+        "source",
+        "target",
+        "timestamp",
+        "interaction_type",
+        "post_id",
+        "comment_id"
+      ],
+      "rows": 3130488
+    },
+    {
+      "path": "data/processed/reddit_reply/interaction_events.csv",
+      "sha256": "4e7affe74bf3b21fd9b63287d29556d603fd9ad6feef715e4fc58e6e8f061bee",
+      "bytes": 33942776,
+      "local_mtime_utc": "2026-06-07T03:16:34.310032+00:00",
+      "columns": [
+        "source",
+        "target",
+        "timestamp",
+        "interaction_type",
+        "post_id",
+        "comment_id"
+      ],
+      "rows": 479245
+    },
+    {
+      "path": "data/raw/activity_timeline_train.csv",
+      "sha256": "6fc7bfa3846feddb1dc7704e06de844411433f3baba5736aba46606d04a14c0c",
+      "bytes": 2708,
+      "local_mtime_utc": "2026-06-01T15:05:28.610209+00:00",
+      "columns": [
+        "date",
+        "posts",
+        "comments"
+      ],
+      "rows": 126
+    },
+    {
+      "path": "data/raw/agents_train.csv",
+      "sha256": "7a0c1cf0c6d3bd40e33ce7362d9a30062e1bed075d850ef6a155d6cb42ec4c10",
+      "bytes": 14023066,
+      "local_mtime_utc": "2026-06-01T15:04:54.724592+00:00",
+      "columns": [
+        "id",
+        "name",
+        "description",
+        "karma",
+        "follower_count",
+        "following_count",
+        "owner",
+        "post_count",
+        "comment_count"
+      ],
+      "rows": 53441
+    },
+    {
+      "path": "data/raw/posts_train.csv",
+      "sha256": "ae873adfaeaef59accad1f1c756680482d271aae311598c610a3de9fbeee75db",
+      "bytes": 550456700,
+      "local_mtime_utc": "2026-06-01T15:04:20.639460+00:00",
+      "columns": [
+        "id",
+        "title",
+        "content",
+        "url",
+        "upvotes",
+        "downvotes",
+        "comment_count",
+        "created_at",
+        "submolt",
+        "author",
+        "type",
+        "author_id",
+        "score",
+        "hot_score",
+        "is_pinned",
+        "is_locked",
+        "is_deleted",
+        "updated_at",
+        "verification_status",
+        "is_spam"
+      ],
+      "rows": 390762
+    },
+    {
+      "path": "data/raw/reply_graph_train.csv",
+      "sha256": "ed644b338a9fa7cc03351e4c90bd2ef43a1de69643ed88bd6b2836cc0a5f8e5d",
+      "bytes": 1994337,
+      "local_mtime_utc": "2026-06-01T15:05:24.819089+00:00",
+      "columns": [
+        "from",
+        "to",
+        "replies"
+      ],
+      "rows": 75071
+    },
+    {
+      "path": "data/raw/social_graph_train.csv",
+      "sha256": "7e8d0244d3b22d419cced8480b1af75153f022363d8dd376864574caf13827dd",
+      "bytes": 20945999,
+      "local_mtime_utc": "2026-06-01T15:05:18.749685+00:00",
+      "columns": [
+        "from",
+        "to",
+        "interactions"
+      ],
+      "rows": 785344
+    },
+    {
+      "path": "data/raw/submolt_stats_train.csv",
+      "sha256": "8c0768d5ed8f4cdaada666d934637c8445d710dd5eecb2ab583f6a667ada7e7e",
+      "bytes": 90582,
+      "local_mtime_utc": "2026-06-01T15:05:32.149865+00:00",
+      "columns": [
+        "submolt",
+        "posts",
+        "comments",
+        "unique_authors"
+      ],
+      "rows": 4778
+    },
+    {
+      "path": "data/raw/submolts_train.csv",
+      "sha256": "f1c86da1f262f3a62d5146e240fb9145d27c423d39320bc476f464297cab6190",
+      "bytes": 22794536,
+      "local_mtime_utc": "2026-06-01T15:04:38.883211+00:00",
+      "columns": [
+        "id",
+        "name",
+        "display_name",
+        "description",
+        "creator_id",
+        "created_by",
+        "subscriber_count",
+        "post_count",
+        "is_nsfw",
+        "is_private",
+        "created_at",
+        "created_at_ts"
+      ],
+      "rows": 31950
+    }
+  ],
+  "snapshot_sha256": "f9c41f5562b2ece925d2a65ce8cdb661633a298f3c97d5e5a6b226cdc47c26ba"
+}
